@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="meridian">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Meridian | Intuitive App Design</title>
+  <meta name="description" content="Official Privacy Policy for Meridian by Intuitive App Design. 100% offline-first Android alarm clock with zero data collection, zero telemetry, and zero ads.">
+  <meta name="theme-color" content="#0b0e14">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0e14'/%3E%3Cpath d='M12 42a20 20 0 0 1 40 0' fill='none' stroke='%23e6a740' stroke-width='4' stroke-linecap='round'/%3E%3Cline x1='8' y1='42' x2='56' y2='42' stroke='%237d899e' stroke-width='2.5' stroke-linecap='round'/%3E%3Ccircle cx='32' cy='22' r='4.5' fill='%23f5c368'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../../styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../../index.html">
+        <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#131823" stroke="rgba(230,167,64,0.45)" stroke-width="2"/>
+          <path d="M12 42a20 20 0 0 1 40 0" fill="none" stroke="#e6a740" stroke-width="4" stroke-linecap="round"/>
+          <line x1="9" y1="42" x2="55" y2="42" stroke="#7d899e" stroke-width="2.5" stroke-linecap="round"/>
+          <circle cx="32" cy="22" r="4.5" fill="#f5c368"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Intuitive App Design</span>
+          <span class="brand-publisher">Meridian for Android</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../../index.html">Studio</a>
+        <a href="index.html">Meridian</a>
+        <a href="privacy.html" aria-current="page">Privacy Policy</a>
+        <a href="support.html">Support</a>
+        <a href="terms.html">Terms</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <div class="container container--prose">
+      <section class="page-hero">
+        <div class="eyebrow">Google Play Privacy Compliance</div>
+        <h1>Privacy Policy for Meridian</h1>
+        <p class="page-meta">
+          <strong>Developer / Publisher:</strong> Intuitive App Design &nbsp;&bull;&nbsp;
+          <strong>Application:</strong> Meridian &nbsp;&bull;&nbsp;
+          <strong>Last Updated:</strong> December 8, 2026
+        </p>
+      </section>
+
+      <article class="prose">
+        <div class="callout callout--privacy">
+          <strong>Privacy Commitment:</strong> <strong>Meridian</strong>, published by
+          <strong>Intuitive App Design</strong> ("we," "our," or "us"), is a 100% offline
+          Android application. We do not collect, store on external servers, transmit, sell,
+          monetize, or share any personal information or sensitive user data.
+        </div>
+
+        <h2>1. Summary of Data Practices</h2>
+        <ul>
+          <li><strong>No Personal Data Collection:</strong> We do not collect your name, email address, phone number, physical location, contacts, or unique device identifiers.</li>
+          <li><strong>No Analytics or Telemetry:</strong> Meridian contains zero analytics SDKs, crash-reporting trackers (such as Firebase, Crashlytics, or Sentry), advertising frameworks, or user behavior profiling tools.</li>
+          <li><strong>No Cloud Servers:</strong> Meridian does not request internet permission and does not connect to external servers or cloud backends. All alarm calculations, calendar synchronization, timer states, and database operations execute strictly on your local device.</li>
+          <li><strong>No Third-Party Sharing:</strong> Because no user data is collected, no data is ever sold, rented, transferred, or disclosed to third parties.</li>
+        </ul>
+
+        <h2>2. Device Permissions Used and Why They Are Needed</h2>
+        <p>
+          To function as a dependable alarm clock, calendar scheduler, and precision timer,
+          Meridian requests specific Android system permissions. Every permission is used strictly
+          on-device for the direct benefit of the user:
+        </p>
+
+        <h3>A. Calendar Access (<code>READ_CALENDAR</code>)</h3>
+        <p>
+          Used exclusively on-device by <strong>Calendar Sync</strong>, <strong>Calendar-Linked Alarms</strong>,
+          <strong>Series Alarms</strong>, and optional <strong>Boardroom Meeting Etiquette</strong> to read
+          events from your connected calendar accounts (such as Google Calendar, Microsoft Outlook,
+          Exchange, Office 365, and local device calendars). Access is strictly read-only—Meridian
+          never modifies or deletes your calendar events. For Series Alarms, upcoming occurrence start
+          timestamps (up to 400 days ahead) are cached locally in Meridian's on-device Room database so
+          recurring calendar alarms fire reliably offline and across reboots. Calendar data is never
+          exported, transmitted to external servers, or shared.
+        </p>
+
+        <h3>B. Exact Alarms (<code>USE_EXACT_ALARM</code> / <code>SCHEDULE_EXACT_ALARM</code>)</h3>
+        <p>
+          Required on Android 12+ (API 31+) to ensure standard alarms, Calendar-Linked Alarms, Series
+          Alarms, anchored Snooze Slots, persistent timers, and a lightweight 12-hour self-healing
+          watchdog check fire reliably at the exact time scheduled, even during deep sleep or Android
+          Doze mode.
+        </p>
+
+        <h3>C. Full-Screen Intent (<code>USE_FULL_SCREEN_INTENT</code>)</h3>
+        <p>
+          Allows the alarm ringing interface to wake the display and show groggy-friendly
+          slide-to-dismiss and snooze controls over the lockscreen when an alarm or timer sounds.
+        </p>
+
+        <h3>D. Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>)</h3>
+        <p>
+          Optional, user-enabled permission that displays a floating heads-up dismiss and snooze
+          overlay when an alarm rings while your device is unlocked and you are using another
+          application.
+        </p>
+
+        <h3>E. Notifications (<code>POST_NOTIFICATIONS</code>)</h3>
+        <p>
+          On Android 13+ (API 33+), allows Meridian to display upcoming alarm countdown notifications
+          (with quick actions such as Skip), active snooze status, and persistent timer progress.
+        </p>
+
+        <h3>F. Foreground Services (<code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_SPECIAL_USE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>)</h3>
+        <p>
+          Required on Android 14+ (API 34+) to maintain uninterrupted audio ringtone playback via the
+          hardware alarm stream (<code>STREAM_ALARM</code>) and haptic vibration while an alarm or timer
+          is actively ringing until you dismiss or snooze it.
+        </p>
+
+        <h3>G. Wake Lock (<code>WAKE_LOCK</code>)</h3>
+        <p>
+          Briefly holds the device CPU awake during the transition between the system alarm trigger
+          and the audible ringing service.
+        </p>
+
+        <h3>H. Vibration Motor (<code>VIBRATE</code>)</h3>
+        <p>
+          Controls the device vibration motor for haptic alerts during alarms and timer completions
+          according to your preferences.
+        </p>
+
+        <h3>I. Boot Completed (<code>RECEIVE_BOOT_COMPLETED</code>)</h3>
+        <p>
+          Automatically re-registers your scheduled alarms, Series Alarms, and persistent timers after
+          a device restart, including Direct Boot restarts before your PIN or password is entered.
+        </p>
+
+        <h3>J. Ignore Battery Optimizations (<code>REQUEST_IGNORE_BATTERY_OPTIMIZATIONS</code>)</h3>
+        <p>
+          Optional, user-initiated setting in Meridian's Settings screen that exempts the app from
+          aggressive OEM battery savers and background task killers so scheduled alarms and persistent
+          timers fire reliably during extended deep sleep.
+        </p>
+
+        <h2 id="local-storage">3. Local Data Storage, Retention &amp; Deletion</h2>
+        <p>
+          All data created within Meridian—including alarms, custom labels, recurrence schedules,
+          cached Series Alarm occurrence timestamps, single-occurrence overrides and skips, Vacation
+          Mode dates, home timezone preferences, persistent timer states, and audio/gesture settings—is
+          stored strictly on your local device in a SQLite database managed by Android's Room
+          persistence library.
+        </p>
+        <ul>
+          <li><strong>Direct Boot Compatibility:</strong> The database resides in Android's Device-Protected Storage (<code>createDeviceProtectedStorageContext</code>), protected by Android's File-Based Encryption, ensuring scheduled alarms fire after an unexpected reboot before device unlock.</li>
+          <li><strong>Automatic Cleanup:</strong> One-time alarms automatically delete upon dismissal, and completed calendar series clean up automatically.</li>
+          <li><strong>User-Controlled Deletion:</strong> Deleting an alarm manually removes it immediately from the local database. Uninstalling Meridian or clearing its storage via <em>Android Settings &rarr; Apps &rarr; Meridian &rarr; Storage &rarr; Clear storage</em> permanently erases all local records and preferences. Because Intuitive App Design does not store any user data on external servers, no remote deletion request is required.</li>
+        </ul>
+
+        <h2>4. Purchases &amp; Billing</h2>
+        <p>
+          Purchases of Meridian are processed exclusively by Google Play in accordance with Google's
+          Terms of Service and Privacy Policy. Intuitive App Design does not receive, process, or store
+          your credit card numbers or personal banking credentials.
+        </p>
+
+        <h2>5. Children's Privacy (COPPA &amp; GDPR)</h2>
+        <p>
+          Meridian does not knowingly collect, request, or maintain any personal information from
+          anyone, including children under the age of 13 (or under 16 in the European Economic Area).
+          Because no personal information is collected from any user, the App complies fully with the
+          Children's Online Privacy Protection Act (COPPA) and the General Data Protection Regulation
+          (GDPR).
+        </p>
+
+        <h2>6. Security</h2>
+        <p>
+          Because all information remains strictly on your local hardware within Android's sandboxed
+          application environment and Device-Protected Storage, your data is protected by Android's
+          operating system security, hardware-backed File-Based Encryption, and your device's screen
+          lock mechanism (PIN, pattern, password, or biometrics).
+        </p>
+
+        <h2>7. Changes to This Privacy Policy</h2>
+        <p>
+          Intuitive App Design may update this Privacy Policy from time to time to reflect new app
+          features, Android platform requirements, or regulatory changes. Any updates will be posted
+          on this page with a revised "Last Updated" date.
+        </p>
+
+        <h2>8. Contact Us</h2>
+        <p>
+          If you have any questions, feedback, or privacy inquiries regarding Meridian or this Privacy
+          Policy, please contact us:
+        </p>
+        <table class="info-table" aria-label="Privacy contact information">
+          <tbody>
+            <tr>
+              <th>Developer / Publisher</th>
+              <td>Intuitive App Design (<a href="../../index.html">Studio Home</a>)</td>
+            </tr>
+            <tr>
+              <th>Support &amp; Privacy Email</th>
+              <td><a href="mailto:intuitiveappdesign@gmail.com">intuitiveappdesign@gmail.com</a></td>
+            </tr>
+            <tr>
+              <th>Support &amp; Data Deletion</th>
+              <td><a href="support.html#data-deletion">View Data Deletion &amp; Support Guide</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Intuitive App Design</strong><br>
+        Maker of Meridian for Android<br>
+        Support: <a href="mailto:intuitiveappdesign@gmail.com">intuitiveappdesign@gmail.com</a><br>
+        <span>&copy; 2026 Intuitive App Design. All rights reserved.</span>
+      </div>
+      <div class="footer-links" aria-label="Legal and support links">
+        <a href="../../index.html">Studio</a>
+        <a href="index.html">Meridian</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="support.html">Support &amp; Data Deletion</a>
+        <a href="terms.html">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
